@@ -8,6 +8,7 @@
 | [0046-permutations](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0046-permutations) |
 | [0054-spiral-matrix](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0054-spiral-matrix) |
 | [0078-subsets](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0078-subsets) |
+| [0088-merge-sorted-array](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0137-single-number-ii) |
 | [0198-house-robber](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0198-house-robber) |
@@ -85,6 +86,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0088-merge-sorted-array) |
 | [0202-happy-number](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0202-happy-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -213,6 +215,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0242-valid-anagram) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 ## Dynamic Programming
