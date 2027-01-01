@@ -19,6 +19,7 @@
 | [0498-diagonal-traverse](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0498-diagonal-traverse) |
 | [0724-find-pivot-index](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0735-asteroid-collision) |
+| [0986-interval-list-intersections](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0986-interval-list-intersections) |
 | [1250-check-if-it-is-a-good-array](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/1250-check-if-it-is-a-good-array) |
 | [1260-shift-2d-grid](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/1260-shift-2d-grid) |
 | [1706-where-will-the-ball-fall](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/1706-where-will-the-ball-fall) |
@@ -88,6 +89,7 @@
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0088-merge-sorted-array) |
 | [0202-happy-number](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0202-happy-number) |
+| [0986-interval-list-intersections](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0986-interval-list-intersections) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -234,4 +236,8 @@
 |  |
 | ------- |
 | [1250-check-if-it-is-a-good-array](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/1250-check-if-it-is-a-good-array) |
+## Sweep Line
+|  |
+| ------- |
+| [0986-interval-list-intersections](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0986-interval-list-intersections) |
 <!---LeetCode Topics End-->
