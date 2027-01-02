@@ -15,6 +15,7 @@
 | [0198-house-robber](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0198-house-robber) |
 | [0204-count-primes](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0204-count-primes) |
 | [0219-contains-duplicate-ii](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0219-contains-duplicate-ii) |
+| [0283-move-zeroes](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0303-range-sum-query-immutable) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0498-diagonal-traverse](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0498-diagonal-traverse) |
@@ -90,6 +91,7 @@
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0088-merge-sorted-array) |
 | [0202-happy-number](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0202-happy-number) |
+| [0283-move-zeroes](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0283-move-zeroes) |
 | [0986-interval-list-intersections](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0986-interval-list-intersections) |
 ## Floyd's Cycle Finding Algorithm
 |  |
