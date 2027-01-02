@@ -7,6 +7,7 @@
 | [0039-combination-sum](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0046-permutations) |
 | [0054-spiral-matrix](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0054-spiral-matrix) |
+| [0056-merge-intervals](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0056-merge-intervals) |
 | [0078-subsets](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0136-single-number) |
@@ -217,6 +218,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0242-valid-anagram) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -240,4 +242,8 @@
 |  |
 | ------- |
 | [0986-interval-list-intersections](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0986-interval-list-intersections) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
