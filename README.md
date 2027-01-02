@@ -89,6 +89,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0088-merge-sorted-array) |
 | [0202-happy-number](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0283-move-zeroes) |
@@ -178,6 +179,7 @@
 | ------- |
 | [0006-zigzag-conversion](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0006-zigzag-conversion) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0242-valid-anagram](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0242-valid-anagram) |
 | [2120-execution-of-all-suffix-instructions-staying-in-a-grid](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/2120-execution-of-all-suffix-instructions-staying-in-a-grid) |
 ## Recursion
@@ -248,4 +250,20 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0056-merge-intervals) |
+## String Matching
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Z Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Manohar4468/LeetCode_Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 <!---LeetCode Topics End-->
