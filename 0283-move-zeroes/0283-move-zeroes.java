@@ -22,8 +22,7 @@ class Solution {
         if(zero < non_zero){
         nums[zero]=nums[non_zero];
         nums[non_zero]=0;
-        zero++;
-        non_zero++;
+        
         }
         else
         {
